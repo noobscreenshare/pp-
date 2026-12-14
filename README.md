@@ -1,10 +1,10 @@
-# pp_rs
+# paths_parser_rs
 
 ![Rust](https://img.shields.io/badge/Rust-2024-161616?style=flat-square&logo=rust&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-161616?style=flat-square)
 ![Architecture](https://img.shields.io/badge/Architecture-x64-161616?style=flat-square)
 
-**pp_rs** — инструмент для анализа файловых путей, содержимого файлов и истории их изменений в Windows.
+**paths_parser_rs** — инструмент для анализа файловых путей, содержимого файлов и истории их изменений в Windows.
 
 Программа извлекает пути из текстовых дампов, приводит их к единому формату и сопоставляет с данными файловой системы. Для каждого файла доступна подробная информация о его происхождении, внутренней структуре, цифровой подписи и истории активности.
 
