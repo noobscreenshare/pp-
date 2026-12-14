@@ -16,24 +16,17 @@
 
 Для сборки потребуются [Rust](https://rustup.rs/) и [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) с компонентами C++ и Windows SDK.
 
-**Release** — оптимизированная сборка для использования.
+Выполните команду в корневой директории проекта.
 
 ```powershell
 cargo build --release --locked
 ```
 
-**Debug** — сборка для разработки и отладки.
+Готовый исполняемый файл:
 
-```powershell
-cargo build --locked
+```text
+target/release/paths_parser_rs.exe
 ```
-
-Расположение исполняемого файла зависит от выбранного режима сборки.
-
-| Build | Output |
-|:------|:-------|
-| Release | `target/release/paths_parser_rs.exe` |
-| Debug | `target/debug/paths_parser_rs.exe` |
 
 > [!NOTE]
 > Для работы с USN Journal необходимы права администратора и файловая система NTFS.
